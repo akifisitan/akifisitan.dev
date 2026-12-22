@@ -1,26 +1,30 @@
 <script lang="ts">
 	import { onMount } from "svelte";
-	let p = 0;
-	let visible = false;
+
+	let p = $state(0);
+	let visible = $state(false);
+
 	onMount(() => {
 		visible = true;
+		let timeout: ReturnType<typeof setTimeout>;
 		function next() {
 			p += 0.1;
 			const remaining = 1 - p;
-			if (remaining > 0.15) setTimeout(next, 500 / remaining);
+			if (remaining > 0.15) timeout = setTimeout(next, 500 / remaining);
 		}
-		setTimeout(next, 250);
+		timeout = setTimeout(next, 250);
+		return () => clearTimeout(timeout);
 	});
 </script>
 
 {#if visible}
 	<div class="progress-container">
-		<div class="progress" style="width: {p * 100}%" />
+		<div class="progress" style="width: {p * 100}%"></div>
 	</div>
 {/if}
 
 {#if p >= 0.4}
-	<div class="fade" />
+	<div class="fade"></div>
 {/if}
 
 <style>

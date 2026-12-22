@@ -1,0 +1,13 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"useTabs": true,
+	"tabWidth": 2,
+	"singleQuote": false,
+	"trailingComma": "es5",
+	"printWidth": 95,
+	"endOfLine": "lf",
+	"sortTailwindcss": {
+		"stylesheet": "./src/app.css"
+	},
+	"ignorePatterns": ["pnpm-lock.yaml", "build", ".svelte-kit", "static"]
+}

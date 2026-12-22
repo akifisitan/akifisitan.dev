@@ -4,8 +4,10 @@
 		<p class="pb-2">Seems that does <span class="text-rose-600">not</span> exist</p>
 		<a
 			class="mx-auto w-16 rounded-md border-[2px] border-gray-900 bg-emerald-800 p-1 text-center transition hover:bg-emerald-900"
-			href="/">Home</a
+			href="/"
 		>
+			Home
+		</a>
 	</div>
 </div>
 

@@ -5,7 +5,7 @@
 		link?: string;
 		icon: string;
 	};
-	export let project: Project;
+	let { project }: { project: Project } = $props();
 </script>
 
 {#if project.link}
@@ -16,7 +16,7 @@
 		class="flex rounded-lg px-3.5 py-2 text-zinc-950 opacity-50 transition-all duration-200 ease-out hover:bg-[#9fd02311] hover:opacity-100 dark:text-zinc-50"
 	>
 		<img
-			class="mr-5 size-9 flex-shrink-0 self-center"
+			class="mr-5 size-9 shrink-0 self-center"
 			src="icons/{project.icon}.svg"
 			alt="{project.name} icon"
 		/>
@@ -27,10 +27,10 @@
 	</a>
 {:else}
 	<div
-		class="flex select-none rounded-lg px-3.5 py-2 text-zinc-950 opacity-50 transition-all duration-200 ease-out hover:bg-[#9fd02311] hover:opacity-100 dark:text-zinc-50"
+		class="flex rounded-lg px-3.5 py-2 text-zinc-950 opacity-50 transition-all duration-200 ease-out select-none hover:bg-[#9fd02311] hover:opacity-100 dark:text-zinc-50"
 	>
 		<img
-			class="mr-5 size-9 flex-shrink-0 self-center"
+			class="mr-5 size-9 shrink-0 self-center"
 			src="icons/{project.icon}.svg"
 			alt="{project.name} icon"
 		/>

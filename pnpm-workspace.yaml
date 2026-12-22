@@ -1,0 +1,8 @@
+minimumReleaseAgeExclude:
+  - "@lucide/*"
+  - "@oxfmt/*"
+  - "@oxlint/*"
+  - "@sveltejs/*"
+  - oxfmt
+  - oxlint
+  - svelte-check

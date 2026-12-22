@@ -1,11 +1,11 @@
-<script>
-	import { page } from "$app/stores";
+<script lang="ts">
+	import { page } from "$app/state";
 </script>
 
 <div class="outer">
 	<div class="inner">
 		<h1>Oops</h1>
-		{#if $page.status === 404}
+		{#if page.status === 404}
 			<p>Seems that does not exist</p>
 		{:else}
 			<p>Something went wrong</p>

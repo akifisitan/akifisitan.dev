@@ -1,12 +1,15 @@
-<script>
-	import "../app.pcss";
-	import { navigating } from "$app/stores";
+<script lang="ts">
+	import "../app.css";
+	import { navigating } from "$app/state";
 	import Loading from "$lib/components/Loading.svelte";
 	import Nav from "$lib/components/Nav.svelte";
 	import { ModeWatcher } from "mode-watcher";
+	import type { Snippet } from "svelte";
+
+	let { children }: { children: Snippet } = $props();
 </script>
 
-{#if $navigating}
+{#if navigating.to}
 	<Loading />
 {/if}
 
@@ -19,12 +22,12 @@
 <Nav />
 
 <div>
-	<slot />
+	{@render children()}
 </div>
 
 <div class="py-8"></div>
 
-<style lang="postcss">
+<style>
 	@media (min-width: 640px) {
 		div::before {
 			position: fixed;

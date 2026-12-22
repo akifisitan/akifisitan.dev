@@ -24,7 +24,7 @@
 			rel="noopener noreferrer"
 			class="not-prose flex items-center gap-1 border-b border-zinc-300 text-zinc-900 transition-all duration-200 hover:border-zinc-700 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-300"
 		>
-			<svelte:component this={link.icon} class="size-5" /><span>{link.name}</span>
+			<link.icon class="size-5" /><span>{link.name}</span>
 		</a>
 	{/each}
 </div>

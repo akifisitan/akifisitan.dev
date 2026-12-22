@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Linkedin from "lucide-svelte/icons/linkedin";
-	import Github from "lucide-svelte/icons/github";
+	import Linkedin from "$lib/components/icons/Linkedin.svelte";
+	import Github from "$lib/components/icons/Github.svelte";
 	import Signature from "./Signature.svelte";
 	import LightSwitch from "./LightSwitch.svelte";
 </script>
@@ -15,8 +15,9 @@
 			<a
 				href="/projects"
 				class="transition duration-200 hover:text-zinc-700 dark:hover:text-zinc-200"
-				>Projects</a
 			>
+				Projects
+			</a>
 			<a
 				href="https://github.com/akifisitan"
 				target="_blank"

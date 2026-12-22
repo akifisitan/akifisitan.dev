@@ -10,7 +10,7 @@
 	<meta property="og:description" content="Akif Isitan's Projects" />
 </svelte:head>
 
-<main class="container prose prose-zinc dark:prose-invert md:max-w-screen-lg">
+<main class="container prose prose-zinc md:max-w-5xl dark:prose-invert">
 	<h1 class="text-center">Projects</h1>
 	<section class="pb-8">
 		{#each projectSections as section}

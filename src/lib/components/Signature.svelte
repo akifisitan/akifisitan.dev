@@ -1,11 +1,11 @@
 <script lang="ts">
-	import type { IconProps } from "lucide-svelte";
+	import type { SVGAttributes } from "svelte/elements";
 
-	type $$Props = IconProps;
+	let props: SVGAttributes<SVGSVGElement> = $props();
 </script>
 
 <svg
-	{...$$restProps}
+	{...props}
 	xmlns="http://www.w3.org/2000/svg"
 	width="175"
 	height="153"
@@ -26,7 +26,7 @@
 	/>
 </svg>
 
-<style lang="postcss">
+<style>
 	@media (prefers-reduced-motion) {
 		path {
 			animation: none !important;
@@ -61,6 +61,6 @@
 		animation: grow 10s ease forwards infinite;
 		transform-origin: center;
 		animation-delay: 0s;
-		@apply stroke-primary;
+		stroke: var(--primary);
 	}
 </style>
